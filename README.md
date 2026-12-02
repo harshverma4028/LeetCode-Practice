@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2824-check-if-the-number-is-fascinating](https://github.com/harshverma4028/LeetCode-Practice/tree/master/2824-check-if-the-number-is-fascinating) |
 | [2831-number-of-beautiful-pairs](https://github.com/harshverma4028/LeetCode-Practice/tree/master/2831-number-of-beautiful-pairs) |
 | [3024-type-of-triangle](https://github.com/harshverma4028/LeetCode-Practice/tree/master/3024-type-of-triangle) |
+| [3274-check-if-two-chessboard-squares-have-the-same-color](https://github.com/harshverma4028/LeetCode-Practice/tree/master/3274-check-if-two-chessboard-squares-have-the-same-color) |
 ## String
 |  |
 | ------- |
@@ -225,6 +226,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3019-furthest-point-from-origin](https://github.com/harshverma4028/LeetCode-Practice/tree/master/3019-furthest-point-from-origin) |
 | [3194-find-words-containing-character](https://github.com/harshverma4028/LeetCode-Practice/tree/master/3194-find-words-containing-character) |
 | [3258-count-substrings-that-satisfy-k-constraint-i](https://github.com/harshverma4028/LeetCode-Practice/tree/master/3258-count-substrings-that-satisfy-k-constraint-i) |
+| [3274-check-if-two-chessboard-squares-have-the-same-color](https://github.com/harshverma4028/LeetCode-Practice/tree/master/3274-check-if-two-chessboard-squares-have-the-same-color) |
 | [3312-number-of-changing-keys](https://github.com/harshverma4028/LeetCode-Practice/tree/master/3312-number-of-changing-keys) |
 | [3353-existence-of-a-substring-in-a-string-and-its-reverse](https://github.com/harshverma4028/LeetCode-Practice/tree/master/3353-existence-of-a-substring-in-a-string-and-its-reverse) |
 | [3379-score-of-a-string](https://github.com/harshverma4028/LeetCode-Practice/tree/master/3379-score-of-a-string) |
